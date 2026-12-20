@@ -5,6 +5,7 @@ import { Pagination } from '../components/Pagination';
 import { SearchForm } from '../components/SearchForm';
 import { useCatalogSearchParams } from '../hooks/useCatalogSearchParams';
 import { useCharacters } from '../hooks/useCharacters';
+import './CatalogPage.css';
 
 export const CatalogPage = () => {
   const { page, search, searchQuery, updateSearch, updatePage } = useCatalogSearchParams();
@@ -34,13 +35,15 @@ export const CatalogPage = () => {
       {isLoading && <p>Loading...</p>}
       {!isLoading && error !== null && <p>{error}</p>}
       {!isLoading && !error && characters.length === 0 && <p>No characters found.</p>}
-      {!isLoading && !error && characters.length > 0 && (
-        <div>
-          <CharacterList characters={characters} searchQuery={searchQuery} />
-          <Pagination page={page} totalPages={totalPages} onPageChange={handlePageChange} />
-        </div>
-      )}
-      <Outlet />
+      <div className="catalog-layout">
+        {!isLoading && !error && characters.length > 0 && (
+          <div>
+            <CharacterList characters={characters} searchQuery={searchQuery} />
+            <Pagination page={page} totalPages={totalPages} onPageChange={handlePageChange} />
+          </div>
+        )}
+        <Outlet />
+      </div>
     </>
   );
 };
