@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Mechanical Keyboard",
+    "price": 120,
+    "category": "Peripherals",
+    "description": "Compact 75% wireless mechanical keyboard with tactile switches and aluminum frame.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%232b3440'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Mechanical Keyboard</text></svg>"
+  },
+  {
+    "id": 2,
+    "title": "Ergonomic Mouse",
+    "price": 65,
+    "category": "Peripherals",
+    "description": "Lightweight wireless mouse with programmable buttons and high-precision sensor.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%233b4252'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Ergonomic Mouse</text></svg>"
+  },
+  {
+    "id": 3,
+    "title": "27-inch 4K Monitor",
+    "price": 340,
+    "category": "Displays",
+    "description": "IPS panel with 99% sRGB coverage, USB-C power delivery, and slim bezels.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%231e293b'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>4K Monitor</text></svg>"
+  },
+  {
+    "id": 4,
+    "title": "Noise-Cancelling Headphones",
+    "price": 195,
+    "category": "Audio",
+    "description": "Over-ear wireless headphones with active noise cancellation and 30-hour battery life.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23334155'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Headphones</text></svg>"
+  },
+  {
+    "id": 5,
+    "title": "USB-C Docking Station",
+    "price": 85,
+    "category": "Accessories",
+    "description": "Multi-port hub with HDMI 4K, Ethernet, SD card reader, and 100W pass-through charging.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23475569'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>USB-C Dock</text></svg>"
+  },
+  {
+    "id": 6,
+    "title": "Desk Mat XL",
+    "price": 30,
+    "category": "Accessories",
+    "description": "Water-resistant stitched desk pad providing smooth tracking for keyboard and mouse.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%231f2937'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Desk Mat XL</text></svg>"
+  }
+]
