@@ -5,7 +5,7 @@
     "price": 120,
     "category": "Peripherals",
     "description": "Compact 75% wireless mechanical keyboard with tactile switches and aluminum frame.",
-    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%232b3440'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Mechanical Keyboard</text></svg>"
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzJiMzQ0MCcvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+S2V5Ym9hcmQ8L3RleHQ+PC9zdmc+"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "price": 65,
     "category": "Peripherals",
     "description": "Lightweight wireless mouse with programmable buttons and high-precision sensor.",
-    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%233b4252'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Ergonomic Mouse</text></svg>"
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzNiNDI1MicvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+TW91c2U8L3RleHQ+PC9zdmc+"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "price": 340,
     "category": "Displays",
     "description": "IPS panel with 99% sRGB coverage, USB-C power delivery, and slim bezels.",
-    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%231e293b'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>4K Monitor</text></svg>"
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzFlMjliMicvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+NEsgTW9uaXRvcjwvdGV4dD48L3N2Zz4="
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "price": 195,
     "category": "Audio",
     "description": "Over-ear wireless headphones with active noise cancellation and 30-hour battery life.",
-    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23334155'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Headphones</text></svg>"
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzMzNDE1NScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+SGVhZHBob25lczwvdGV4dD48L3N2Zz4="
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "price": 85,
     "category": "Accessories",
     "description": "Multi-port hub with HDMI 4K, Ethernet, SD card reader, and 100W pass-through charging.",
-    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23475569'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>USB-C Dock</text></svg>"
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzQ3NTU2OScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+VVNCLUMgRG9jazwvdGV4dD48L3N2Zz4="
   },
   {
     "id": 6,
@@ -45,6 +45,6 @@
     "price": 30,
     "category": "Accessories",
     "description": "Water-resistant stitched desk pad providing smooth tracking for keyboard and mouse.",
-    "image": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%231f2937'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='20'>Desk Mat XL</text></svg>"
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzFmMjkzNycvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+RGVzayBNYXQgWEw8L3RleHQ+PC9zdmc+"
   }
 ]
