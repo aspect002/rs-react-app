@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Mechanical Keyboard",
+    "price": 120,
+    "category": "Peripherals",
+    "description": "Compact 75% wireless mechanical keyboard with tactile switches and aluminum frame.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzJiMzQ0MCcvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+S2V5Ym9hcmQ8L3RleHQ+PC9zdmc+"
+  },
+  {
+    "id": 2,
+    "title": "Ergonomic Mouse",
+    "price": 65,
+    "category": "Peripherals",
+    "description": "Lightweight wireless mouse with programmable buttons and high-precision sensor.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzNiNDI1MicvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+TW91c2U8L3RleHQ+PC9zdmc+"
+  },
+  {
+    "id": 3,
+    "title": "27-inch 4K Monitor",
+    "price": 340,
+    "category": "Displays",
+    "description": "IPS panel with 99% sRGB coverage, USB-C power delivery, and slim bezels.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzFlMjliMicvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+NEsgTW9uaXRvcjwvdGV4dD48L3N2Zz4="
+  },
+  {
+    "id": 4,
+    "title": "Noise-Cancelling Headphones",
+    "price": 195,
+    "category": "Audio",
+    "description": "Over-ear wireless headphones with active noise cancellation and 30-hour battery life.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzMzNDE1NScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+SGVhZHBob25lczwvdGV4dD48L3N2Zz4="
+  },
+  {
+    "id": 5,
+    "title": "USB-C Docking Station",
+    "price": 85,
+    "category": "Accessories",
+    "description": "Multi-port hub with HDMI 4K, Ethernet, SD card reader, and 100W pass-through charging.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzQ3NTU2OScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+VVNCLUMgRG9jazwvdGV4dD48L3N2Zz4="
+  },
+  {
+    "id": 6,
+    "title": "Desk Mat XL",
+    "price": 30,
+    "category": "Accessories",
+    "description": "Water-resistant stitched desk pad providing smooth tracking for keyboard and mouse.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nMjAwJz48cmVjdCB3aWR0aD0nMzAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nIzFmMjkzNycvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkb21pbmFudC1iYXNlbGluZT0nbWlkZGxlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjZmZmJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyMCc+RGVzayBNYXQgWEw8L3RleHQ+PC9zdmc+"
+  }
+]
